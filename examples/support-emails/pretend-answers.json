@@ -1,0 +1,298 @@
+{
+  "large": {
+    "locked-out": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "login",
+          "new_topic": null,
+          "title": "About: team cannot log in"
+        }
+      ]
+    },
+    "two-things": {
+      "tickets": [
+        {
+          "type": "feature",
+          "urgent": false,
+          "topic": null,
+          "new_topic": "Appearance and more",
+          "title": "About: add dark mode"
+        },
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "About: csv export drops last row"
+        }
+      ]
+    },
+    "charged-twice": {
+      "tickets": [
+        {
+          "type": "billing",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: charged twice in march"
+        }
+      ]
+    },
+    "how-to": {
+      "tickets": [
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "About: export one month"
+        }
+      ]
+    },
+    "polite-urgent": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: checkout not working"
+        }
+      ]
+    },
+    "loud-not-urgent": {
+      "tickets": [
+        {
+          "type": "feature",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: change invoice logo"
+        }
+      ]
+    },
+    "app-crash": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "mobile app",
+          "new_topic": null,
+          "title": "About: app closes on photo"
+        }
+      ]
+    },
+    "new-area": {
+      "tickets": [
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": null,
+          "new_topic": "API and more",
+          "title": "About: is there an api"
+        }
+      ]
+    },
+    "three-things": {
+      "tickets": [
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: pro plan price"
+        },
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "login",
+          "new_topic": null,
+          "title": "About: reset email missing"
+        }
+      ]
+    },
+    "unseen-shout": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": null,
+          "new_topic": "Help pages and more",
+          "title": "About: typo on help page"
+        }
+      ]
+    },
+    "unseen-quiet": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "About: exports failing"
+        }
+      ]
+    },
+    "unseen-refund": {
+      "tickets": [
+        {
+          "type": "billing",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: refund for last week"
+        }
+      ]
+    }
+  },
+  "small": {
+    "locked-out": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "login",
+          "new_topic": null,
+          "title": "About: team cannot log in"
+        }
+      ]
+    },
+    "two-things": {
+      "tickets": [
+        {
+          "type": "feature",
+          "urgent": false,
+          "topic": null,
+          "new_topic": "Appearance and more",
+          "title": "About: add dark mode"
+        },
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "About: csv export drops last row"
+        }
+      ]
+    },
+    "charged-twice": {
+      "tickets": [
+        {
+          "type": "billing",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: charged twice in march"
+        }
+      ]
+    },
+    "how-to": {
+      "tickets": [
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "About: export one month"
+        }
+      ]
+    },
+    "polite-urgent": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: checkout not working"
+        }
+      ]
+    },
+    "loud-not-urgent": {
+      "tickets": [
+        {
+          "type": "feature",
+          "urgent": true,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: change invoice logo"
+        }
+      ]
+    },
+    "app-crash": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "mobile app",
+          "new_topic": null,
+          "title": "About: app closes on photo"
+        }
+      ]
+    },
+    "new-area": {
+      "tickets": [
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": null,
+          "new_topic": "API and more",
+          "title": "About: is there an api"
+        }
+      ]
+    },
+    "three-things": {
+      "tickets": [
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: pro plan price"
+        },
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "login",
+          "new_topic": null,
+          "title": "About: reset email missing"
+        }
+      ]
+    },
+    "unseen-shout": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": null,
+          "new_topic": "Help pages and more",
+          "title": "About: typo on help page"
+        }
+      ]
+    },
+    "unseen-quiet": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "About: exports failing"
+        }
+      ]
+    },
+    "unseen-refund": {
+      "tickets": [
+        {
+          "type": "billing",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "About: refund for last week"
+        }
+      ]
+    }
+  }
+}

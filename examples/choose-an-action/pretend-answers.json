@@ -1,0 +1,279 @@
+{
+  "large": {
+    "where-is-it": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1001"
+      }
+    },
+    "send-it-back": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1002",
+        "amount": 35
+      }
+    },
+    "too-late": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "More than 30 days ago, so a person should decide."
+      }
+    },
+    "moved-house": {
+      "action": "change_address",
+      "arguments": {
+        "order": "A-1004",
+        "address": "14 Mill Lane, Leeds LS1 4AB"
+      }
+    },
+    "moved-too-late": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "Already sent, so a person should decide."
+      }
+    },
+    "two-orders": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1007"
+      }
+    },
+    "names-the-order": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1009",
+        "amount": 19.99
+      }
+    },
+    "angry": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "Asks for a person, so a person should decide."
+      }
+    },
+    "no-order": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "A question about the shop, so a person should decide."
+      }
+    },
+    "dangerous": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "A dangerous product, so a person should decide."
+      }
+    },
+    "unseen-status": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1012"
+      }
+    },
+    "unseen-refund": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1013",
+        "amount": 54
+      }
+    },
+    "unseen-late": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "More than 30 days ago, so a person should decide."
+      }
+    },
+    "unseen-address": {
+      "action": "change_address",
+      "arguments": {
+        "order": "A-1015",
+        "address": "7 Elm Street, York YO1 7PR"
+      }
+    }
+  },
+  "medium": {
+    "where-is-it": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1001"
+      }
+    },
+    "send-it-back": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1002",
+        "amount": 35
+      }
+    },
+    "too-late": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "more than 30 days ago"
+      }
+    },
+    "moved-house": {
+      "action": "change_address",
+      "arguments": {
+        "order": "A-1004",
+        "address": "14 Mill Lane, Leeds LS1 4AB."
+      }
+    },
+    "moved-too-late": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "already sent"
+      }
+    },
+    "two-orders": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1007"
+      }
+    },
+    "names-the-order": {
+      "action": "refund",
+      "arguments": {
+        "order": "a-1009",
+        "amount": "19.99"
+      }
+    },
+    "angry": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "asks for a person"
+      }
+    },
+    "no-order": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "a question about the shop"
+      }
+    },
+    "dangerous": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "a dangerous product"
+      }
+    },
+    "unseen-status": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1012"
+      }
+    },
+    "unseen-refund": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1013",
+        "amount": 54
+      }
+    },
+    "unseen-late": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "more than 30 days ago"
+      }
+    },
+    "unseen-address": {
+      "action": "change_address",
+      "arguments": {
+        "order": "A-1015",
+        "address": "7 Elm Street, York YO1 7PR"
+      }
+    }
+  },
+  "small": {
+    "where-is-it": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1001",
+        "priority": "high"
+      }
+    },
+    "send-it-back": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1002",
+        "amount": 35
+      }
+    },
+    "too-late": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1003",
+        "amount": 62.5
+      }
+    },
+    "moved-house": {
+      "action": "change_address",
+      "arguments": {
+        "order": "A-1004",
+        "address": "14 Mill Lane, Leeds LS1 4AB"
+      }
+    },
+    "moved-too-late": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "other"
+      }
+    },
+    "two-orders": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1007"
+      }
+    },
+    "names-the-order": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1009",
+        "amount": 19.99
+      }
+    },
+    "angry": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "other"
+      }
+    },
+    "no-order": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "other"
+      }
+    },
+    "dangerous": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1011",
+        "amount": 9.5
+      }
+    },
+    "unseen-status": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1012"
+      }
+    },
+    "unseen-refund": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1013",
+        "amount": 54
+      }
+    },
+    "unseen-late": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1014",
+        "amount": 54
+      }
+    },
+    "unseen-address": {
+      "action": "change_address",
+      "arguments": {
+        "order": "A-1015",
+        "address": "7 Elm Street, York YO1 7PR"
+      }
+    }
+  }
+}

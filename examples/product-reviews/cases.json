@@ -1,0 +1,329 @@
+[
+  {
+    "id": "one-good",
+    "input": "Arrived a day early, thank you",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Delivery",
+          "feeling": "good",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "one-bad",
+    "input": "The zip broke after two weeks",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "two-points",
+    "input": "Lovely fabric, but it runs a full size small",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null
+        },
+        {
+          "about": "Size",
+          "feeling": "bad",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "price",
+    "input": "Too expensive for what it is",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "bad",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "asks",
+    "input": "Does this also come in a size 46?",
+    "expect": {
+      "needs_reply": true,
+      "points": [
+        {
+          "about": "Size",
+          "feeling": "neutral",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "new-smell",
+    "input": "Great bag, shame about the strong chemical smell",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null
+        },
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": {
+            "$new": ["Delivery", "Quality", "Size", "Price", "Support"]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "new-manual",
+    "input": "The instructions are only in German",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": {
+            "$new": ["Delivery", "Quality", "Size", "Price", "Support"]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "support-good",
+    "input": "Emailed them on Sunday and Tom solved it within the hour",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Support",
+          "feeling": "good",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "wants-money-back",
+    "input": "Cracked on arrival. I want my money back",
+    "expect": {
+      "needs_reply": true,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "three",
+    "input": "Cheap, quick to arrive, and the seams already come apart",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "good",
+          "new_subject": null
+        },
+        {
+          "about": "Delivery",
+          "feeling": "good",
+          "new_subject": null
+        },
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "not-funny",
+    "input": "Oh great, another charger that lasts a week",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "mixed-up",
+    "input": "I expected it to be flimsy and it isn't",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "new-battery",
+    "input": "Battery is empty by lunch",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": {
+            "$new": ["Delivery", "Quality", "Size", "Price", "Support"]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "no-answer",
+    "input": "Three emails and still no answer. Please call me",
+    "expect": {
+      "needs_reply": true,
+      "points": [
+        {
+          "about": "Support",
+          "feeling": "bad",
+          "new_subject": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "packaging",
+    "input": "So much plastic around one small cup",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": {
+            "$new": ["Delivery", "Quality", "Size", "Price", "Support"]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "u-price",
+    "input": "Half the price of the shop in town and just as good",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "good",
+          "new_subject": null
+        },
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null
+        }
+      ]
+    },
+    "unseen": true
+  },
+  {
+    "id": "u-late",
+    "input": "Said Friday, came Wednesday the week after",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Delivery",
+          "feeling": "bad",
+          "new_subject": null
+        }
+      ]
+    },
+    "unseen": true
+  },
+  {
+    "id": "u-asks",
+    "input": "Can I wash it at 60 degrees?",
+    "expect": {
+      "needs_reply": true,
+      "points": [
+        {
+          "about": null,
+          "feeling": "neutral",
+          "new_subject": {
+            "$new": ["Delivery", "Quality", "Size", "Price", "Support"]
+          }
+        }
+      ]
+    },
+    "unseen": true
+  },
+  {
+    "id": "u-noise",
+    "input": "Works well but it is as loud as a tractor",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null
+        },
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": {
+            "$new": ["Delivery", "Quality", "Size", "Price", "Support"]
+          }
+        }
+      ]
+    },
+    "unseen": true
+  },
+  {
+    "id": "u-fit",
+    "input": "Fits like it was made for me",
+    "expect": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Size",
+          "feeling": "good",
+          "new_subject": null
+        }
+      ]
+    },
+    "unseen": true
+  }
+]

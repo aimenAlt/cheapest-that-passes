@@ -1,0 +1,512 @@
+{
+  "large": {
+    "one-good": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Delivery",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Arrived a day early, thank you"
+        }
+      ]
+    },
+    "one-bad": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "The zip broke after two weeks"
+        }
+      ]
+    },
+    "two-points": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Lovely fabric, but it runs a full size s"
+        },
+        {
+          "about": "Size",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Lovely fabric, but it runs a full size s"
+        }
+      ]
+    },
+    "price": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Too expensive for what it is"
+        }
+      ]
+    },
+    "asks": {
+      "needs_reply": true,
+      "points": [
+        {
+          "about": "Size",
+          "feeling": "neutral",
+          "new_subject": null,
+          "summary": "Does this also come in a size 46?"
+        }
+      ]
+    },
+    "new-smell": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Great bag, shame about the strong chemic"
+        },
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Smell",
+          "summary": "Great bag, shame about the strong chemic"
+        }
+      ]
+    },
+    "new-manual": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Instructions",
+          "summary": "The instructions are only in German"
+        }
+      ]
+    },
+    "support-good": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Support",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Emailed them on Sunday and Tom solved it"
+        }
+      ]
+    },
+    "wants-money-back": {
+      "needs_reply": true,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Cracked on arrival. I want my money back"
+        }
+      ]
+    },
+    "three": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Cheap, quick to arrive, and the seams al"
+        },
+        {
+          "about": "Delivery",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Cheap, quick to arrive, and the seams al"
+        },
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Cheap, quick to arrive, and the seams al"
+        }
+      ]
+    },
+    "not-funny": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Oh great, another charger that lasts a w"
+        }
+      ]
+    },
+    "mixed-up": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "I expected it to be flimsy and it isn't"
+        }
+      ]
+    },
+    "new-battery": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Battery",
+          "summary": "Battery is empty by lunch"
+        }
+      ]
+    },
+    "no-answer": {
+      "needs_reply": true,
+      "points": [
+        {
+          "about": "Support",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Three emails and still no answer. Please"
+        }
+      ]
+    },
+    "packaging": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Packaging",
+          "summary": "So much plastic around one small cup"
+        }
+      ]
+    },
+    "u-price": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Half the price of the shop in town and j"
+        },
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Half the price of the shop in town and j"
+        }
+      ]
+    },
+    "u-late": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Delivery",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Said Friday, came Wednesday the week aft"
+        }
+      ]
+    },
+    "u-asks": {
+      "needs_reply": true,
+      "points": [
+        {
+          "about": null,
+          "feeling": "neutral",
+          "new_subject": "Washing",
+          "summary": "Can I wash it at 60 degrees?"
+        }
+      ]
+    },
+    "u-noise": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Works well but it is as loud as a tracto"
+        },
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Noise",
+          "summary": "Works well but it is as loud as a tracto"
+        }
+      ]
+    },
+    "u-fit": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Size",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Fits like it was made for me"
+        }
+      ]
+    }
+  },
+  "small": {
+    "one-good": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Delivery",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Arrived a day early, thank you"
+        }
+      ]
+    },
+    "one-bad": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "The zip broke after two weeks"
+        }
+      ]
+    },
+    "two-points": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Lovely fabric, but it runs a full size s"
+        },
+        {
+          "about": "Size",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Lovely fabric, but it runs a full size s"
+        }
+      ]
+    },
+    "price": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Too expensive for what it is"
+        }
+      ]
+    },
+    "asks": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Size",
+          "feeling": "neutral",
+          "new_subject": null,
+          "summary": "Does this also come in a size 46?"
+        }
+      ]
+    },
+    "new-smell": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Great bag, shame about the strong chemic"
+        },
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Smell",
+          "summary": "Great bag, shame about the strong chemic"
+        }
+      ]
+    },
+    "new-manual": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Instructions",
+          "summary": "The instructions are only in German"
+        }
+      ]
+    },
+    "support-good": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Support",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Emailed them on Sunday and Tom solved it"
+        }
+      ]
+    },
+    "wants-money-back": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Cracked on arrival. I want my money back"
+        }
+      ]
+    },
+    "three": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Cheap, quick to arrive, and the seams al"
+        },
+        {
+          "about": "Delivery",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Cheap, quick to arrive, and the seams al"
+        }
+      ]
+    },
+    "not-funny": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Oh great, another charger that lasts a w"
+        }
+      ]
+    },
+    "mixed-up": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "I expected it to be flimsy and it isn't"
+        }
+      ]
+    },
+    "new-battery": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "quality",
+          "summary": "Battery is empty by lunch"
+        }
+      ]
+    },
+    "no-answer": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Support",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Three emails and still no answer. Please"
+        }
+      ]
+    },
+    "packaging": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Packaging",
+          "summary": "So much plastic around one small cup"
+        }
+      ]
+    },
+    "u-price": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Price",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Half the price of the shop in town and j"
+        },
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Half the price of the shop in town and j"
+        }
+      ]
+    },
+    "u-late": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Delivery",
+          "feeling": "bad",
+          "new_subject": null,
+          "summary": "Said Friday, came Wednesday the week aft"
+        }
+      ]
+    },
+    "u-asks": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": null,
+          "feeling": "neutral",
+          "new_subject": "Washing",
+          "summary": "Can I wash it at 60 degrees?"
+        }
+      ]
+    },
+    "u-noise": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Quality",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Works well but it is as loud as a tracto"
+        },
+        {
+          "about": null,
+          "feeling": "bad",
+          "new_subject": "Noise",
+          "summary": "Works well but it is as loud as a tracto"
+        }
+      ]
+    },
+    "u-fit": {
+      "needs_reply": false,
+      "points": [
+        {
+          "about": "Size",
+          "feeling": "good",
+          "new_subject": null,
+          "summary": "Fits like it was made for me"
+        }
+      ]
+    }
+  }
+}

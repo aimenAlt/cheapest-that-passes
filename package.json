@@ -1,0 +1,52 @@
+{
+  "name": "cheapest-that-passes",
+  "version": "0.1.0",
+  "description": "Find the cheapest AI model that gets your own examples right, for any answer that is at least partly right or wrong.",
+  "license": "MIT",
+  "author": "Aimen Altaiyeb",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aimenAlt/cheapest-that-passes.git"
+  },
+  "type": "module",
+  "bin": {
+    "cheapest-that-passes": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./test": {
+      "types": "./dist/testing.d.ts",
+      "default": "./dist/testing.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/check-dist.ts",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "demo": "node src/cli.ts examples/support-emails/job.ts --yes --max-dollars 1",
+    "prices": "node scripts/prices.ts && node scripts/company-prices.ts"
+  },
+  "keywords": [
+    "llm",
+    "eval",
+    "structured-output",
+    "model-comparison",
+    "cost",
+    "json"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

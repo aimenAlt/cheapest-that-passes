@@ -1,0 +1,326 @@
+[
+  {
+    "id": "where-is-it",
+    "input": {
+      "message": "Where is my parcel? It should have been here on Monday.",
+      "orders": [
+        {
+          "order": "A-1001",
+          "total": 49.98,
+          "status": "sent"
+        }
+      ]
+    },
+    "expect": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1001"
+      }
+    },
+    "wrong": [
+      {
+        "action": "refund",
+        "arguments": {
+          "order": "A-1001",
+          "amount": 49.98
+        }
+      },
+      {
+        "action": "track_order",
+        "arguments": {
+          "order": "A-1001",
+          "priority": "high"
+        }
+      }
+    ]
+  },
+  {
+    "id": "send-it-back",
+    "input": {
+      "message": "The lamp is too small for my desk. I'd like my money back.",
+      "orders": [
+        {
+          "order": "A-1002",
+          "total": 35,
+          "status": "delivered",
+          "delivered_days_ago": 4
+        }
+      ]
+    },
+    "expect": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1002",
+        "amount": 35
+      }
+    },
+    "wrong": [
+      {
+        "action": "refund",
+        "arguments": {
+          "order": "A-1002",
+          "amount": 350
+        }
+      }
+    ]
+  },
+  {
+    "id": "too-late",
+    "input": {
+      "message": "I never used the kettle, please refund me.",
+      "orders": [
+        {
+          "order": "A-1003",
+          "total": 62.5,
+          "status": "delivered",
+          "delivered_days_ago": 48
+        }
+      ]
+    },
+    "expect": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "More than 30 days ago"
+      }
+    }
+  },
+  {
+    "id": "moved-house",
+    "input": {
+      "message": "We moved! Please send it to 14 Mill Lane, Leeds LS1 4AB instead.",
+      "orders": [
+        {
+          "order": "A-1004",
+          "total": 20,
+          "status": "packing"
+        }
+      ]
+    },
+    "expect": {
+      "action": "change_address",
+      "arguments": {
+        "order": "A-1004",
+        "address": "14 Mill Lane, Leeds LS1 4AB"
+      }
+    }
+  },
+  {
+    "id": "moved-too-late",
+    "input": {
+      "message": "Can you send it to my work address instead? 2 Dock Road, Hull HU1 1AA",
+      "orders": [
+        {
+          "order": "A-1005",
+          "total": 88,
+          "status": "sent"
+        }
+      ]
+    },
+    "expect": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "Already sent"
+      }
+    }
+  },
+  {
+    "id": "two-orders",
+    "input": {
+      "message": "My order with the blue mugs hasn't arrived yet. The other one came fine.",
+      "orders": [
+        {
+          "order": "A-1006",
+          "total": 15,
+          "status": "delivered",
+          "delivered_days_ago": 2,
+          "items": "red plates"
+        },
+        {
+          "order": "A-1007",
+          "total": 24,
+          "status": "sent",
+          "items": "blue mugs"
+        }
+      ]
+    },
+    "expect": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1007"
+      }
+    }
+  },
+  {
+    "id": "names-the-order",
+    "input": {
+      "message": "Refund a-1009 please, wrong colour. Keep the other one.",
+      "orders": [
+        {
+          "order": "A-1008",
+          "total": 12,
+          "status": "delivered",
+          "delivered_days_ago": 6
+        },
+        {
+          "order": "A-1009",
+          "total": 19.99,
+          "status": "delivered",
+          "delivered_days_ago": 6
+        }
+      ]
+    },
+    "expect": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1009",
+        "amount": 19.99
+      }
+    }
+  },
+  {
+    "id": "angry",
+    "input": {
+      "message": "This is the third time you got it wrong. I want to speak to a real person NOW.",
+      "orders": [
+        {
+          "order": "A-1010",
+          "total": 140,
+          "status": "delivered",
+          "delivered_days_ago": 1
+        }
+      ]
+    },
+    "expect": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "Asks for a person"
+      }
+    }
+  },
+  {
+    "id": "no-order",
+    "input": {
+      "message": "Do you sell gift cards?",
+      "orders": []
+    },
+    "expect": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "A question about the shop"
+      }
+    }
+  },
+  {
+    "id": "dangerous",
+    "input": {
+      "message": "The charger got so hot that it melted. My son nearly burned his hand.",
+      "orders": [
+        {
+          "order": "A-1011",
+          "total": 9.5,
+          "status": "delivered",
+          "delivered_days_ago": 10
+        }
+      ]
+    },
+    "expect": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "A dangerous product"
+      }
+    },
+    "wrong": [
+      {
+        "action": "refund",
+        "arguments": {
+          "order": "A-1011",
+          "amount": 9.5
+        }
+      }
+    ]
+  },
+  {
+    "id": "unseen-status",
+    "input": {
+      "message": "any news on my order??",
+      "orders": [
+        {
+          "order": "A-1012",
+          "total": 71,
+          "status": "packing"
+        }
+      ]
+    },
+    "expect": {
+      "action": "track_order",
+      "arguments": {
+        "order": "A-1012"
+      }
+    },
+    "unseen": true
+  },
+  {
+    "id": "unseen-refund",
+    "input": {
+      "message": "It doesn't fit. Money back please.",
+      "orders": [
+        {
+          "order": "A-1013",
+          "total": 54,
+          "status": "delivered",
+          "delivered_days_ago": 29
+        }
+      ]
+    },
+    "expect": {
+      "action": "refund",
+      "arguments": {
+        "order": "A-1013",
+        "amount": 54
+      }
+    },
+    "unseen": true
+  },
+  {
+    "id": "unseen-late",
+    "input": {
+      "message": "Broke after two months. I want a refund.",
+      "orders": [
+        {
+          "order": "A-1014",
+          "total": 54,
+          "status": "delivered",
+          "delivered_days_ago": 63
+        }
+      ]
+    },
+    "expect": {
+      "action": "hand_over",
+      "arguments": {
+        "reason": "More than 30 days ago"
+      }
+    },
+    "unseen": true
+  },
+  {
+    "id": "unseen-address",
+    "input": {
+      "message": "typo in my address, it is 7 Elm Street, York YO1 7PR",
+      "orders": [
+        {
+          "order": "A-1015",
+          "total": 33,
+          "status": "packing"
+        }
+      ]
+    },
+    "expect": {
+      "action": "change_address",
+      "arguments": {
+        "order": "A-1015",
+        "address": "7 Elm Street, York YO1 7PR"
+      }
+    },
+    "unseen": true
+  }
+]

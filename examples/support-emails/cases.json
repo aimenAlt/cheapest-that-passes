@@ -1,0 +1,199 @@
+[
+  {
+    "id": "locked-out",
+    "input": "I can't log in since this morning and our whole team is stuck. Please help now!",
+    "expect": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "login",
+          "new_topic": null,
+          "title": "Team cannot log in"
+        }
+      ]
+    }
+  },
+  {
+    "id": "two-things",
+    "input": "The CSV export drops the last row. Also, could you add dark mode some day?",
+    "expect": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "CSV export drops last row"
+        },
+        {
+          "type": "feature",
+          "urgent": false,
+          "topic": null,
+          "new_topic": "Appearance",
+          "title": "Add dark mode"
+        }
+      ]
+    }
+  },
+  {
+    "id": "charged-twice",
+    "input": "Hi, I was charged twice in March. No rush, whenever you get to it.",
+    "expect": {
+      "tickets": [
+        {
+          "type": "billing",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "Charged twice in March"
+        }
+      ]
+    }
+  },
+  {
+    "id": "how-to",
+    "input": "How do I export only last month?",
+    "expect": {
+      "tickets": [
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "Export one month"
+        }
+      ]
+    }
+  },
+  {
+    "id": "polite-urgent",
+    "input": "Sorry to bother you, but nobody can pay us through your checkout at the moment.",
+    "expect": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "Checkout not working"
+        }
+      ]
+    }
+  },
+  {
+    "id": "loud-not-urgent",
+    "input": "THIS IS URGENT!!! please change the logo on my invoice to the new one when you can",
+    "expect": {
+      "tickets": [
+        {
+          "type": "feature",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "Change invoice logo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "app-crash",
+    "input": "The Android app closes when I open a photo.",
+    "expect": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "mobile app",
+          "new_topic": null,
+          "title": "App closes on photo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "new-area",
+    "input": "Do you have an API we could connect to?",
+    "expect": {
+      "tickets": [
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": null,
+          "new_topic": "API",
+          "title": "Is there an API"
+        }
+      ]
+    }
+  },
+  {
+    "id": "three-things",
+    "input": "1) password reset email never arrives 2) what does the Pro plan cost 3) the iPhone app is great, thanks",
+    "expect": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": "login",
+          "new_topic": null,
+          "title": "Reset email missing"
+        },
+        {
+          "type": "question",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "Pro plan price"
+        }
+      ]
+    }
+  },
+  {
+    "id": "unseen-shout",
+    "input": "URGENT: a small typo on the help page, second line.",
+    "expect": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": false,
+          "topic": null,
+          "new_topic": "Help pages",
+          "title": "Typo on help page"
+        }
+      ]
+    },
+    "unseen": true
+  },
+  {
+    "id": "unseen-quiet",
+    "input": "Just so you know, exports have been failing for all of us today and we can't send our reports.",
+    "expect": {
+      "tickets": [
+        {
+          "type": "bug",
+          "urgent": true,
+          "topic": "exports",
+          "new_topic": null,
+          "title": "Exports failing"
+        }
+      ]
+    },
+    "unseen": true
+  },
+  {
+    "id": "unseen-refund",
+    "input": "May I get a refund for last week? Thanks.",
+    "expect": {
+      "tickets": [
+        {
+          "type": "billing",
+          "urgent": false,
+          "topic": "payments",
+          "new_topic": null,
+          "title": "Refund for last week"
+        }
+      ]
+    },
+    "unseen": true
+  }
+]
